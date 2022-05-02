@@ -250,3 +250,11 @@ int main() {
         Thread::wait(1000);
     }
 }
+
+# Future Direction
+
+We will add IoT functionalities that enable users to track their intake water daily.
+
+Cong Vu - Hung Nguyen
+Georgia Institute of Technology
+Last Updated: 5/2/2022
