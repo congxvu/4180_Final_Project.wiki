@@ -27,7 +27,6 @@ main.ccp for Mbed
 #include "uLCD_4DGL.h"
 #include "PinDetect.h"
 #include "rtos.h"
-//#include "NeoMatrix.h"
 #include "Speaker.h"
 #define LED_COUNT 24 // uses a 24-led ring
 #define YELLOW 0xFFFF00
