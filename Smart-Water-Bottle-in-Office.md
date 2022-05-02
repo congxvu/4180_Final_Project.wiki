@@ -17,6 +17,9 @@ Demonstration (3 min): https://www.youtube.com/watch?v=7g2n3zWxwoE&t=7s
 
 # Project Idea
 
+# Schematic and Connection Guide
+![IMG_6138](https://user-images.githubusercontent.com/74799683/166343743-6bacbe9b-ca2c-4078-b560-bf78fd76e860.jpg)
+
 # Source Code
 
 main.ccp for Mbed
